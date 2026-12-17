@@ -1,5 +1,8 @@
 # Changelog for DogsMate
 
+1.7.1 - Support for Collie in Vanilla Ranching Expanded. Thanks Draconomial
+
+
 1.7.0 - Mod updated for 1.7 and passed autotests
 
 
